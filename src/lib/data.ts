@@ -737,7 +737,7 @@ export const experiences: Experience[] = [
   {
     company: "Interstride Pvt. Ltd.",
     role: "Frontend Developer",
-    period: "Jun 2025 – Present",
+    period: "Jun 2025 – Sep 2026",
     project:
       "Interstride Platform — Student, Admin, Employer & Admission Portals",
     stack: ["React.js", "TypeScript", "Redux Toolkit"],
@@ -778,7 +778,7 @@ export const experiences: Experience[] = [
     highlights: [
       "Made 4+ modules independently deployable by building them on a Micro Frontend architecture in React.js.",
       "Reduced reported UI defects by ~30% across 8+ modules by building a reusable Material UI component library, documenting it in Storybook and standardizing component patterns.",
-      "Cut unnecessary re-renders by ~35% by profiling with Chrome DevTools Lighthouse and Core Web Vitals, then fixing rendering and bundle-size issues.",
+      "Cut unnecessary re-renders by ~35% and reduced bundle size by profiling components and fixing rendering hot spots.",
       "Reduced manual data handling by ~35% by building filtering, sorting and CRUD workflows against REST APIs.",
     ],
   },
